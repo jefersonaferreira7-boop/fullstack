@@ -1,0 +1,134 @@
+
+a{
+    background-color: pink;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 5px;
+    color:white;
+    margin-bottom: 5px;
+}
+
+a:hover{
+    background-color: gray;
+    color:purple;
+}
+#tudo{
+    border:solid 1px red;
+    min-height: 100dvh;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-rows:auto minmax(0, 1fr) ;
+    gap: 10px;
+}
+header{
+    border:solid 1px yellow;
+    padding: 10px;
+    grid-column: 1 / -1;
+}
+nav{
+    border:solid 1px green;
+    padding: 10px;
+    display:flex;
+    flex-direction: column;
+    grid-column: 1;
+    grid-row: 2;
+
+}
+main{
+    border:solid 1px green;
+    padding: 10px;
+    min-height: 40dvh;
+    grid-column: 2;
+    grid-row: 2;
+}
+footer{
+    border:solid 1px blue;
+    padding: 10px;
+    grid-column: 1 / -1;
+    grid-row: 3;
+}
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+
+table th,
+table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+
+table thead {
+    background-color: #333;
+    color: white;
+}
+
+
+table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+
+table tbody tr:hover {
+    background-color: #e6e6e6;
+}
+
+
+table tfoot {
+    font-weight: bold;
+    background-color: #eee;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 500px;
+    margin: 20px 0;
+}
+
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font: inherit;
+}
+
+
+form input:focus {
+    border-color: #555;
+    outline: 2px solid #ddd;
+}
+
+
+form input[type="submit"] {
+    width: auto;
+    align-self: flex-start;
+    padding: 10px 20px;
+    border: none;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+
+form input[type="submit"]:hover {
+    background-color: #555;
+}
+
+
+
+.acao{
+    width: 16px;
+    height: 16px;
+    margin:10px;
+}
